@@ -1,0 +1,8 @@
+Escopo do .env
+
+SQL_HOST=
+SQL_USER=
+SQL_PWD=
+SQL_DATABASE=
+
+PORT=
